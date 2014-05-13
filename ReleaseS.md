@@ -2,7 +2,9 @@
 
 [TOC]
 
-# v0.1.1 pre-release notes
+# v0.1.1 pre-release  
+
+**Notes**
 
 *'otolith' package v0.1.1* is a pre-release for testing purpose.
 
