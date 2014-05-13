@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the page of 'otolith' project
+Welcome to the page of **'otolith' R package** project
 
 We regret that the project is currently under development and the access is restricted
 
