@@ -8,4 +8,4 @@ If you wish to be informed when the project is ready to be made public, please w
 
 # Wiki Topics
 
-[Release Notes](https://bitbucket.org/jinyung/otolith/wiki/Release%20Notes)
+[Release](https://bitbucket.org/jinyung/otolith/wiki/Release)
