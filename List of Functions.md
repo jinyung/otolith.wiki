@@ -30,3 +30,8 @@ Function        | Description
 `sprdist` 	|Calculate within species Procrustes distance
 `threcv` 	|Optimize threshold on posterior probability
 `updateproj` 	|Update the project
+
+
+-----
+
+*go back to [Home](https://bitbucket.org/jinyung/otolith/wiki/Home)*
