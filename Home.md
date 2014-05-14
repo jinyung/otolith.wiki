@@ -1,11 +1,24 @@
 # Welcome
 
-Welcome to the page of **'otolith' R package** project
+Welcome to the project page of **'otolith' R package**
 
-We regret that the project is currently under development and the access is restricted
+We regret that the access to the project is currently restricted 
 
-If you wish to be informed when the project is ready to be made public, please write to the maintainer of the project at <wongjinyung@gmail.com>
+If you wish to be informed on the public release of the package, please write to the maintainer of the project at <wongjinyung@gmail.com>
+
+# News
+There is no news yet
 
 # Topics
 
-[Release](https://bitbucket.org/jinyung/otolith/wiki/Release)
+- #### [About](https://bitbucket.org/jinyung/otolith/wiki/About)
+
+- #### [List of Functions](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions)
+
+- #### [RELEASE](https://bitbucket.org/jinyung/otolith/wiki/Release)
+
+- #### [Installation Guide](https://bitbucket.org/jinyung/otolith/wiki/Installation Guide)
+
+- #### [Tutorial](https://bitbucket.org/jinyung/otolith/wiki/Tutorial)
+
+- #### [Citation](https://bitbucket.org/jinyung/otolith/wiki/Citation)
