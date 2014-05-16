@@ -12,9 +12,8 @@ Function        | Description
 `mrkfcv` 	|Multiple-run k-fold cross-validation
 `mrkfcv2` 	|Multiple-run k-fold cross-validation (version-2)
 `orderOutline` 	|Order outline pixels
-`otolith` 	|Identification of fish otolith using digital images
 `otopred` 	|Predict new samples based on classification models
-`otosearch` 	|Search new specimens' configuration against project database
+`otosearch`  	|Search new specimens' configuration against project database
 `pccv` 	        |Optimize PC number
 `plotallo` 	|Plot allometric deformation
 `plotpca` 	|Plot PCA bubble plot
