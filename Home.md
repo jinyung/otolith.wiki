@@ -15,6 +15,8 @@ There is no news yet
 
 - #### [List of Functions](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions)
 
+- #### [Roadmap](https://bitbucket.org/jinyung/otolith/wiki/Roadmap)
+
 - #### [RELEASE](https://bitbucket.org/jinyung/otolith/wiki/Release)
 
 - #### [Installation Guide](https://bitbucket.org/jinyung/otolith/wiki/Installation Guide)
