@@ -1,7 +1,7 @@
 # List of releases
 
-* [v0.2.0 release](https://bitbucket.org/jinyung/otolith/wiki/edit/Release#markdown-header-v020-release)
-* [v0.1.0 release](https://bitbucket.org/jinyung/otolith/wiki/edit/Release#markdown-header-v011-pre-release)
+* [v0.2.0 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v020-release)
+* [v0.1.0 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v011-pre-release)
 
 *go back to [Home](https://bitbucket.org/jinyung/otolith/wiki/Home)*
 
@@ -29,7 +29,7 @@ File name|description
 [otolith_0.2.0.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.0.zip?pk=383041)|the package binary .zip *bundled with ImageJ*
 [otolith_0.2.0.tar.gz](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.0.tar.gz)|the package source .tar.gz
 
-*go back to [list](https://bitbucket.org/jinyung/otolith/wiki/edit/Release#markdown-header-list-of-releases)*
+*go back to [list](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-list-of-releases)*
 
 -----
 
@@ -47,7 +47,7 @@ File name|description
 [otolith_0.1.1.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.1.1.zip?pk=383020)|the package binary .zip *bundled with ImageJ*
 [otolith_0.1.1.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.1.1.zip?pk=383021)|the package binary .zip     
 
-*go back to [list](https://bitbucket.org/jinyung/otolith/wiki/edit/Release#markdown-header-list-of-releases)*
+*go back to [list](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-list-of-releases)*
 
 -----
 
