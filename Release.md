@@ -1,7 +1,7 @@
 # List of releases
 
 * [v0.2.0 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v020-release)
-* [v0.1.0 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v011-pre-release)
+* [v0.1.1 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v011-pre-release)
 
 -----
 
