@@ -1,6 +1,6 @@
 # Functions in 'otolith':
 
-- [Image processing and landmark processing](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-image-processing-and-landmark-processing)
+- [Image processing and landmark processing](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-image-processing-and-landmark-sampling)
 
 - [Utility](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-utility)
 
