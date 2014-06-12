@@ -12,8 +12,6 @@
 
 - [Defunct](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-defunct)
 
-*go back to [Home](https://bitbucket.org/jinyung/otolith/wiki/Home)*
-
 -----
 
 ### Image processing and landmark sampling
@@ -77,4 +75,4 @@ Function        | Description
 
 -----
 
-*go back to [top](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-functions-in-otolith)*
+*go back to [top](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-functions-in-otolith) or [Home](https://bitbucket.org/jinyung/otolith/wiki/Home)*
