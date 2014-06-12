@@ -7,7 +7,10 @@ We regret that the access to the project is currently restricted
 If you wish to be informed on the public release of the package, please write to the maintainer of the project at <wongjinyung@gmail.com>
 
 # News
-There is no news yet
+
+* v0.2.0 release (2014.06.12)
+
+-----
 
 # Topics
 
@@ -17,10 +20,12 @@ There is no news yet
 
 - #### [Roadmap](https://bitbucket.org/jinyung/otolith/wiki/Roadmap)
 
-- #### [RELEASE](https://bitbucket.org/jinyung/otolith/wiki/Release)
+- #### [RELEASE (Please download files from here)](https://bitbucket.org/jinyung/otolith/wiki/Release)
 
 - #### [Installation Guide](https://bitbucket.org/jinyung/otolith/wiki/Installation Guide)
 
 - #### [Tutorial](https://bitbucket.org/jinyung/otolith/wiki/Tutorial)
 
-- #### [Citation](https://bitbucket.org/jinyung/otolith/wiki/Citation)
+-----
+
+*Please do not edit the wiki pages without informing the maintainer!*
