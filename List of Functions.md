@@ -76,4 +76,4 @@ Function        | Description
 
 -----
 
-*go back to [top](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-functions-in-otolith) or [Home](https://bitbucket.org/jinyung/otolith/wiki/Home)*
+*go back to [top](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-functions-in-otolith-package) or [Home](https://bitbucket.org/jinyung/otolith/wiki/Home)*
