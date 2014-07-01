@@ -1,4 +1,4 @@
-# Functions in 'otolith':
+# Functions in 'otolith' package
 
 - [Image processing and landmark processing](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-image-processing-and-landmark-sampling)
 
@@ -48,6 +48,7 @@ Function        | Description
 
 Function             | Description
 ---------------------|------------
+`agglda`             |Aggregate LDA models based on iterated k-fold resampling
 `kfcv` / `kfcv2`     |k-fold cross-validation
 `mrkfcv` / `mrkfcv2` |Multiple-run k-fold cross-validation
 `pccv` 	             |Optimize PC number
