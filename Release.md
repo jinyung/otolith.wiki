@@ -14,10 +14,10 @@
 
 File name|description
 ------|------
-[otolith_0.2.0_manual.pdf](https://bitbucket.org/jinyung/otolith/downloads/otolith_v0.2.1_manual.pdf)|the pdf manual of the package
-[otolith_0.2.0.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.1.zip?pk=396534)|the package binary .zip  
-[otolith_0.2.0.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.1.zip?pk=396535)|the package binary .zip *bundled with ImageJ*
-[otolith_0.2.0.tar.gz](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.1.tar.gz)|the package source .tar.gz
+[otolith_0.2.1_manual.pdf](https://bitbucket.org/jinyung/otolith/downloads/otolith_v0.2.1_manual.pdf)|the pdf manual of the package
+[otolith_0.2.1.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.1.zip?pk=396534)|the package binary .zip  
+[otolith_0.2.1.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.1.zip?pk=396535)|the package binary .zip *bundled with [ImageJ](http://imagej.nih.gov/ij/)*
+[otolith_0.2.1.tar.gz](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.1.tar.gz)|the package source .tar.gz
 
 -----
 
@@ -49,7 +49,7 @@ File name|description
 ------|------
 [otolith_0.2.0_manual.pdf](https://bitbucket.org/jinyung/otolith/downloads/otolith_v0.2.0_manual.pdf)|the pdf manual of the package
 [otolith_0.2.0.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.0.zip?pk=383037)|the package binary .zip  
-[otolith_0.2.0.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.0.zip?pk=383041)|the package binary .zip *bundled with ImageJ*
+[otolith_0.2.0.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.0.zip?pk=383041)|the package binary .zip *bundled with [ImageJ](http://imagej.nih.gov/ij/)*
 [otolith_0.2.0.tar.gz](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.0.tar.gz)|the package source .tar.gz
 
 -----
@@ -65,7 +65,7 @@ File name|description
 File name|description
 ------|------
 [otolith_v0.1.1_manual.pdf](https://bitbucket.org/jinyung/otolith/downloads/otolith_v0.1.1_manual.pdf)|the pdf manual of the package
-[otolith_0.1.1.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.1.1.zip?pk=383020)|the package binary .zip *bundled with ImageJ*
+[otolith_0.1.1.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.1.1.zip?pk=383020)|the package binary .zip *bundled with [ImageJ](http://imagej.nih.gov/ij/)*
 [otolith_0.1.1.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.1.1.zip?pk=383021)|the package binary .zip     
 
 -----
