@@ -8,6 +8,7 @@ If you wish to be informed on the public release of the package, please write to
 
 # News
 
+* v0.2.1 release (2014.07.04)
 * v0.2.0 release (2014.06.12)
 
 -----
@@ -20,7 +21,7 @@ If you wish to be informed on the public release of the package, please write to
 
 - #### [Roadmap](https://bitbucket.org/jinyung/otolith/wiki/Roadmap)
 
-- #### [RELEASE (Please download files from here)](https://bitbucket.org/jinyung/otolith/wiki/Release)
+- #### [RELEASE (Download files from here)](https://bitbucket.org/jinyung/otolith/wiki/Release)
 
 - #### [Installation Guide](https://bitbucket.org/jinyung/otolith/wiki/Installation Guide)
 
