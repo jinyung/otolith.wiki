@@ -1,5 +1,52 @@
 # Current release
 
+##v0.2.3 release
+
+**Notes**
+
+- minor corrections on terms used for configuration types
+
+**Files:**
+
+File name|description
+------|------
+[otolith_0.2.3_manual.pdf](https://bitbucket.org/jinyung/otolith/downloads/otolith_v0.2.3_manual.pdf)|the pdf manual of the package
+[otolith_0.2.3.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.3.zip?pk=438169)|the package binary .zip  
+[otolith_0.2.3.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.3.zip?pk=438170)|the package binary .zip *bundled with [ImageJ](http://imagej.nih.gov/ij/)*
+[otolith_0.2.3.tar.gz](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.3.tar.gz)|the package source .tar.gz
+
+-----
+
+# Previous releases
+
+[v0.2.2 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v022-release)
+
+[v0.2.1 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v021-release)
+
+[v0.2.0 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v020-release)
+
+[v0.1.1 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v011-release)
+
+-----
+
+##v0.2.2 release
+
+**Notes**
+
+- `otopred` now supports prediction using combination of multiple views.
+- Bugs in visual display of search result in `otosearch` fixed
+
+**Files:**
+
+File name|description
+------|------
+[otolith_0.2.2_manual.pdf](https://bitbucket.org/jinyung/otolith/downloads/otolith_v0.2.2_manual.pdf)|the pdf manual of the package
+[otolith_0.2.2.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.2.zip?pk=417786)|the package binary .zip  
+[otolith_0.2.2.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.2.zip?pk=417791)|the package binary .zip *bundled with [ImageJ](http://imagej.nih.gov/ij/)*
+[otolith_0.2.2.tar.gz](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.2.tar.gz)|the package source .tar.gz
+
+-----
+
 ##v0.2.1 release
 
 **Notes**
@@ -18,14 +65,6 @@ File name|description
 [otolith_0.2.1.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.1.zip?pk=396534)|the package binary .zip  
 [otolith_0.2.1.zip](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.1.zip?pk=396535)|the package binary .zip *bundled with [ImageJ](http://imagej.nih.gov/ij/)*
 [otolith_0.2.1.tar.gz](https://bitbucket.org/jinyung/otolith/downloads/otolith_0.2.1.tar.gz)|the package source .tar.gz
-
------
-
-# Previous releases
-
-[v0.2.0 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v020-release)
-
-[v0.1.1 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v011-release)
 
 -----
 
