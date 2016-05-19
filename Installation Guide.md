@@ -2,8 +2,7 @@
 Note that not all required packages are available on CRAN.
 
 To install packages from CRAN (within R console):
-```
-#!R
+```R
 install.packages("MASS", "mixOmics", "geomorph", "tree", "jpeg", "png", "tiff")
 ```
 For ***EBImage*** package, please install from [Bioconductor webpage](http://www.bioconductor.org/packages/release/bioc/html/EBImage.html) following its instructions*.
@@ -16,9 +15,7 @@ Download the package zip or source tarball from the [release page](https://bitbu
 
 Install using the following command in R console:
 
-```
-#!R
-
+```R
 install.packages("<path to download zip/tarball>",repos = NULL)
 ```
 
@@ -30,16 +27,13 @@ Or in Windows GUI console go to *Packages > Install package(s) from local zip fi
 
 First, you need to install the ***devtools*** package if you haven't install it:
 
-```
-#!R
-
+```R
 install.packages("devtools")
 ```
 
 Next, install otolith package using the following command:
 
-```
-#!R
+```R
 require(devtools)
 install_bitbucket("otolith", "jinyung")
 ```
