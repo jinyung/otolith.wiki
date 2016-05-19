@@ -4,6 +4,7 @@
     - Adding examples to the documentations  
     - Support for more types of classifiers
     - `updateproj` function with better append utility
+    - Adding package vignettes (tutorial)
 - Partially achieved
     - wrapper for processing steps for search and predict purposes (*partially solved by **release 0.2.0** with* `img2landmark`, *which simplify the processing*)
     - Sliding semi-landmarks integration for `otosearch` and `otopred` function (*updated in **0.2.1 release**, with thanks to kind helps from the creator of Morpho package Stefan*)
