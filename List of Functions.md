@@ -1,16 +1,16 @@
 # Functions in 'otolith' package
 
-- [Image processing and landmark processing](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-image-processing-and-landmark-sampling)
+- [Image processing and landmark processing](https://github.com/jinyung/otolith/wiki/List-of-Functions#image-processing-and-landmark-sampling)
 
-- [Utility](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-utility)
+- [Utility](https://github.com/jinyung/otolith/wiki/List-of-Functions#utility)
 
-- [Morphometrics](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-morphometrics)
+- [Morphometrics](https://github.com/jinyung/otolith/wiki/List-of-Functions#morphometrics)
 
-- [Evaluation of classification](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-evaluation-of-classification)
+- [Evaluation of classification](https://github.com/jinyung/otolith/wiki/List-of-Functions#evaluation-of-classification)
 
-- [Search and Predict](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-search-and-predict)
+- [Search and Predict](https://github.com/jinyung/otolith/wiki/List-of-Functions#search-and-predict)
 
-- [Defunct](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-defunct)
+- [Defunct](https://github.com/jinyung/otolith/wiki/List-of-Functions#defunct)
 
 -----
 
@@ -76,4 +76,4 @@ Function        | Description
 
 -----
 
-*go back to [top](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions#markdown-header-functions-in-otolith-package) or [Home](https://bitbucket.org/jinyung/otolith/wiki/Home)*
+*go back to [top](https://github.com/jinyung/otolith/wiki/List-of-Functions#functions-in-otolith-package)

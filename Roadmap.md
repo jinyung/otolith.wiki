@@ -28,8 +28,4 @@
 - [Shiny](http://shiny.rstudio.com/) GUI
 
 ## Bugs? New Ideas?
-We welcome you to report bug issues or propose new ideas at the [Issues](https://bitbucket.org/jinyung/otolith/issues) page or just drop an email to us.
-
------
-
-*go back to [Home](https://bitbucket.org/jinyung/otolith/wiki/Home)*
+We welcome you to report bug issues or propose new ideas at the [Issues](https://github.com/jinyung/otolith/issues) page or just drop an email to us.

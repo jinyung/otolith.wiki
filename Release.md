@@ -19,13 +19,13 @@ File name|description
 
 # Previous releases
 
-[v0.2.2 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v022-release)
+[v0.2.2 release](https://github.com/jinyung/otolith/wiki/Release#v022-release)
 
-[v0.2.1 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v021-release)
+[v0.2.1 release](https://github.com/jinyung/otolith/wiki/Release#v021-release)
 
-[v0.2.0 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v020-release)
+[v0.2.0 release](https://github.com/jinyung/otolith/wiki/Release#v020-release)
 
-[v0.1.1 release](https://bitbucket.org/jinyung/otolith/wiki/Release#markdown-header-v011-release)
+[v0.1.1 release](https://github.com/jinyung/otolith/wiki/Release#v011-release)
 
 -----
 

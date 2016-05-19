@@ -48,5 +48,3 @@ install_bitbucket("otolith", "jinyung")
 *Note: For users of R version > 3.2.0, you may run into problem installing EBImage due to problem of fftwtools, if this happens try [this solution](https://support.bioconductor.org/p/66799/).
 
 **Note: For the zip file (to run in Windows), there are two types, with or without bundled ImageJ. For user wish to use the shape indices, which is run externally in ImageJ, should download the one with ImageJ. For non-Windows user or user already have ImageJ, to use the shape indices macro, just manually put the macro file (`batch_shape_indices_macro.ijm`, inside the ImageJ-macro folder) into the 'macro' folder inside folder of ImageJ program.
-
-*go back to [Home](https://bitbucket.org/jinyung/otolith/wiki/Home)*

@@ -10,22 +10,5 @@ Wong, J. Y., Chu, C., Chong, V. C., Dhillon, S. K., Loh, K. H. (accepted). Autom
 (download manuscript dataset and script for analysis: [click here](https://bitbucket.org/jinyung/otolith/downloads/analysis.zip))
 
 # News
+* This package will be maintained and updated on GitHub (2016 May 19)
 * Manuscript was accepted for publication in JFB (2016 May 05)
-
------
-
-# Topics
-
-- #### [About](https://bitbucket.org/jinyung/otolith/wiki/About)
-
-- #### [List of Functions](https://bitbucket.org/jinyung/otolith/wiki/List%20of%20Functions)
-
-- #### [Roadmap](https://bitbucket.org/jinyung/otolith/wiki/Roadmap)
-
-- #### [RELEASE (Download files from here)](https://bitbucket.org/jinyung/otolith/wiki/Release)
-
-- #### [Installation Guide](https://bitbucket.org/jinyung/otolith/wiki/Installation Guide)
-
-- #### [Tutorial](https://bitbucket.org/jinyung/otolith/wiki/Tutorial)
-
-- #### [License](https://bitbucket.org/jinyung/otolith/wiki/License)
