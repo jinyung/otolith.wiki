@@ -35,7 +35,7 @@ Next, install otolith package using the following command:
 
 ```R
 require(devtools)
-install_bitbucket("otolith", "jinyung")
+install_github("jinyung/otolith")
 ```
 
 -----
