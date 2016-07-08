@@ -3,9 +3,8 @@
 Welcome to the project page of **'otolith' R package**
 
 # Citation
-*Accepted manuscript:*
 
-Wong, J. Y., Chu, C., Chong, V. C., Dhillon, S. K., Loh, K. H. (accepted). Automated otolith image classification system with multiple views integration: an evaluation on Malaysian Sciaenidae. *Journal of Fish Biology*.
+Wong, J. Y., Chu, C., Chong, V. C., Dhillon, S. K. and Loh, K. H. (2016), Automated otolith image classification with multiple views: an evaluation on Sciaenidae. *J Fish Biol.* [doi:10.1111/jfb.13039](http://onlinelibrary.wiley.com/doi/10.1111/jfb.13039/abstract)
 
 (download manuscript dataset and script for analysis: [click here](https://bitbucket.org/jinyung/otolith/downloads/analysis.zip))
 
