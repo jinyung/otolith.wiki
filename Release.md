@@ -1,6 +1,6 @@
 # Current release
 
-##v0.2.3 release
+## v0.2.3 release
 
 **Notes**
 
@@ -47,7 +47,7 @@ File name|description
 
 -----
 
-##v0.2.1 release
+## v0.2.1 release
 
 **Notes**
 
@@ -68,7 +68,7 @@ File name|description
 
 -----
 
-##v0.2.0 release
+## v0.2.0 release
 
 **Notes**
 
